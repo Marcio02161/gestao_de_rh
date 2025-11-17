@@ -1,0 +1,50 @@
+# .gitignore
+# Arquivos e diretórios a serem ignorados pelo Git
+
+# 1. Ambientes Virtuais
+# Ignora o diretório do ambiente virtual
+venv/
+.venv/
+env/
+
+# 2. Arquivos de Banco de Dados
+# O arquivo do banco de dados SQLite gerado pelo init_db.py
+rh_control.db
+
+# 3. Diretórios de Backup
+# O diretório criado pelo backup.py
+backups/
+
+# 4. Arquivos de Cache e Compilação
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*~$
+
+# Python no macOS
+.DS_Store
+
+# Logs
+*.log
+/logs/
+
+# 5. Configurações de IDEs
+# Visual Studio Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# 6. Arquivos de Dependências
+# Arquivos gerados por pip, setuptools, etc.
+dist/
+build/
+*.egg-info/
+
+# 7. Arquivos de Gráfico (se fossem salvos diretamente)
+*.png
+*.jpg
+*.jpeg
+*.gif

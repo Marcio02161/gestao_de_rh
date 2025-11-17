@@ -1,0 +1,16 @@
+# requirements.txt
+# Dependências necessárias para o projeto RH Control
+
+# Framework Web
+Flask
+
+# Banco de Dados e ORM
+SQLAlchemy
+
+# Segurança (Hashing de Senha e JWT)
+Werkzeug
+PyJWT
+
+# Análise de Dados e Visualização (para utils/charts.py)
+pandas
+matplotlib

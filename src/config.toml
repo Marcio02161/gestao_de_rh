@@ -1,0 +1,41 @@
+# .streamlit/config.toml
+# Arquivo de configuração global para aplicações Streamlit.
+
+[general]
+# Define o e-mail do usuário para fins de rastreamento de uso (opcional)
+# email = "seu_email@exemplo.com"
+
+[server]
+# Porta na qual o Streamlit será executado.
+port = 8501
+
+# Permite que o Streamlit seja executado em um ambiente de rede sem um navegador.
+# Necessário para execução em servidores remotos ou contêineres.
+headless = true
+
+# [client]
+# showSidebarNavigation = true
+
+[browser]
+# Abre o navegador automaticamente ao iniciar o Streamlit.
+# autoRerun = true
+
+[theme]
+# Configurações de tema personalizadas (opcional)
+# Base theme: "light" ou "dark"
+base = "light"
+
+# Cor primária
+primaryColor = "#FF4B4B"
+
+# Cor de fundo
+backgroundColor = "#FFFFFF"
+
+# Cor de fundo do elemento secundário (sidebar, caixas de código)
+secondaryBackgroundColor = "#F0F2F6"
+
+# Cor do texto
+textColor = "#262730"
+
+# Cor da fonte
+# font = "sans serif"
